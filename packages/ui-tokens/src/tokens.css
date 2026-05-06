@@ -1,0 +1,56 @@
+/* Anchor design tokens.
+ *
+ * Single source of truth for brand color, typography, spacing.
+ * Imported by clients/web/src/styles/globals.css and re-exposed via the
+ * Tailwind preset so utilities reference the same values.
+ */
+
+:root {
+  /* Brand */
+  --anchor-indigo: #2a2d7c;
+  --anchor-indigo-fg: #ffffff;
+  --anchor-orange: #f39c2a;
+  --anchor-orange-fg: #1a1a1a;
+
+  /* Surfaces */
+  --anchor-bg: #fafafa;
+  --anchor-surface: #ffffff;
+  --anchor-border: #e5e5e5;
+
+  /* Text */
+  --anchor-text: #1a1a1a;
+  --anchor-text-muted: #6b6b6b;
+
+  /* Status */
+  --anchor-success: #16a34a;
+  --anchor-warning: #d97706;
+  --anchor-danger: #dc2626;
+
+  /* Type */
+  --anchor-font-display: "Space Grotesk", system-ui, -apple-system, sans-serif;
+  --anchor-font-body: "Inter", system-ui, -apple-system, sans-serif;
+  --anchor-font-mono: ui-monospace, "SF Mono", Monaco, Consolas, monospace;
+
+  /* Spacing scale (multiples of 4px) */
+  --anchor-space-1: 0.25rem;
+  --anchor-space-2: 0.5rem;
+  --anchor-space-3: 0.75rem;
+  --anchor-space-4: 1rem;
+  --anchor-space-6: 1.5rem;
+  --anchor-space-8: 2rem;
+
+  /* Radii */
+  --anchor-radius-sm: 4px;
+  --anchor-radius: 8px;
+  --anchor-radius-lg: 12px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --anchor-bg: #0f0f12;
+    --anchor-surface: #18181b;
+    --anchor-border: #27272a;
+    --anchor-text: #f4f4f5;
+    --anchor-text-muted: #a1a1aa;
+  }
+}

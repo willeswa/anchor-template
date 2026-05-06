@@ -1,0 +1,17 @@
+@import "@anchor/ui-tokens/tokens.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--anchor-bg);
+    color: var(--anchor-text);
+  }
+}

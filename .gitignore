@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Builds
+dist/
+build/
+.vite/
+.next/
+.turbo/
+*.tsbuildinfo
+.cache/
+
+# Coverage + test output
+coverage/
+playwright-report/
+test-results/
+.vitest/
+
+# Env files (only .env.example is committed)
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# IDE / editor
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Terraform
+infra/**/.terraform/
+infra/**/.terraform.lock.hcl
+infra/**/*.tfstate
+infra/**/*.tfstate.backup
+infra/**/*.tfvars
+!infra/**/*.auto.tfvars
+
+# Secrets / credentials (never commit)
+*.pem
+*.key
+gcp-service-account*.json

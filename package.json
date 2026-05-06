@@ -1,0 +1,36 @@
+{
+  "name": "anchor",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Anchor — a relationship CRM for solo founders. Monorepo scaffold (Hono + Vite/React + Drizzle on GCP).",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "packageManager": "pnpm@9.12.0",
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "biome check .",
+    "lint:fix": "biome check --write .",
+    "format": "biome format --write .",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test",
+    "test:e2e": "playwright test --config tests/e2e/playwright.config.ts",
+    "db:generate": "turbo run db:generate",
+    "db:migrate": "turbo run db:migrate",
+    "clean": "turbo run clean && rm -rf node_modules .turbo",
+    "prepare": "command -v lefthook >/dev/null 2>&1 && lefthook install || true"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.0.0",
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.9.0",
+    "lefthook": "^1.8.0",
+    "tsx": "^4.19.0",
+    "turbo": "^2.3.0",
+    "typescript": "~5.6.3"
+  }
+}
